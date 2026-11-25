@@ -38,10 +38,6 @@ window.SITE_PUBLICATIONS = [
     summary: {
       en: "GeoVLDrive injects multi-layer 3D features into a VLM through gated cross-attention. A structured latent chain of thought connects future geometry, key-agent motion, and driving meta-actions to an action expert that generates and ranks trajectories. It achieves 91.8 PDMS on NAVSIM v1 and 90.9 EPDMS on NAVSIM v2.",
       zh: "GeoVLDrive 通过门控交叉注意力将多层三维特征注入 VLM，并以结构化潜在思维链组织未来几何、关键智能体运动与驾驶元动作，引导动作专家生成候选轨迹并评分。在 NAVSIM v1 上达到 91.8 PDMS，在 NAVSIM v2 上达到 90.9 EPDMS。"
-    },
-    contribution: {
-      en: "First author; led framework design and implementation, data preparation, model training, and evaluation.",
-      zh: "第一作者；主导框架设计与搭建、数据处理、模型训练和评测。"
     }
   },
   {

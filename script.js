@@ -105,12 +105,6 @@
       }
       const links = document.createElement('div');
       links.className = 'publication-links';
-      if (paper.contribution?.[language]) {
-        const contribution = document.createElement('p');
-        contribution.className = 'publication-contribution';
-        contribution.textContent = paper.contribution[language];
-        details.append(contribution);
-      }
       links.append(publicationLink(language === 'zh' ? '论文' : 'Paper', paper.url));
       if (paper.pdf) links.append(publicationLink('PDF', paper.pdf));
       if (paper.citationFile) links.append(publicationLink('BibTeX', paper.citationFile, true));
