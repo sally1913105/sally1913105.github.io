@@ -7,7 +7,7 @@
   <meta name="description" content="Jiahui Huang, Algorithm Engineer at Xiaomi EV and M.Eng. graduate of Beihang University. Research in computer vision, geometric representations, world models, and vision-language-action learning.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Jiahui Huang | Computer Vision & Embodied Intelligence">
-  <meta property="og:description" content="Research interests, selected publications, professional experience, and postgraduate education.">
+  <meta property="og:description" content="Research interests, selected publications, research projects, professional experience, and education.">
   <meta property="og:image" content="https://sally1913105.github.io/assets/jiahui-huang.jpg">
   <meta property="og:url" content="https://sally1913105.github.io/">
   <link rel="canonical" href="https://sally1913105.github.io/">
@@ -25,6 +25,7 @@
     <symbol id="icon-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-9 9m-1-9H5v14h14v-4"/></symbol>
     <symbol id="icon-scholar" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/></symbol>
     <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.4c0-.9-.3-1.6-.7-2 2.7-.3 5.5-1.3 5.5-6a4.7 4.7 0 0 0-1.3-3.3c.1-.3.6-1.6-.1-3.2 0 0-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C6.1 3.8 5 4.1 5 4.1c-.7 1.6-.2 2.9-.1 3.2a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6-.4.4-.7 1.1-.7 2V22"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 5l9 8 9-8"/></symbol>
     <symbol id="icon-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
   </svg>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -33,7 +34,8 @@
     <nav class="section-nav" data-nav aria-label="Main navigation">
       <a href="#about" data-i18n="navAbout" aria-current="location">About</a>
       <a href="#research" data-i18n="focusTitle">Research interests</a>
-      <a href="#publications" data-i18n="publicationsTitle">Selected publications</a>
+      <a href="#publications" data-i18n="navPublications">Publications</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
       <a href="#experience" data-i18n="navExperience">Experience</a>
       <a href="#education" data-i18n="navEducation">Education</a>
     </nav>
@@ -53,30 +55,49 @@
         <div class="profile-links">
           <a href="https://scholar.google.com/citations?user=WqSa6isAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-scholar"/></svg><span>Google Scholar</span><svg class="icon external-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
           <a href="https://github.com/sally1913105" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg><span>GitHub</span><svg class="icon external-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+          <a href="mailto:jiahuihuang.sally@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg><span class="email-address">jiahuihuang.sally@gmail.com</span></a>
         </div>
       </div>
     </aside>
     <main id="main" class="main-column">
       <section id="about" class="academic-section biography-section" aria-labelledby="about-title">
         <h2 id="about-title" data-i18n="aboutTitle">About me</h2>
-        <p class="biography" data-i18n="aboutBody">I am an Algorithm Engineer at Xiaomi EV, working on embodied intelligence for autonomous driving and robotics. My current work focuses on vision-language-action (VLA) models and world models for action learning. I am a co-author of DriveUniTok and Xiaomi OneVL, both released as arXiv preprints in 2026.</p>
-        <p class="biography" data-i18n="aboutResearch">My research centers on how predictive world representations and 3D geometry can support reasoning and action generation. I am also interested in AI agents and agent harnesses, especially context management, tool use, and orchestration for reliable long-horizon task execution.</p>
-        <p class="biography" data-i18n="aboutBackground">Previously, I worked on future BEV prediction and BEV pretraining, multi-camera and multi-task perception, and monocular 3D detection. I received my M.Eng. in Traffic and Transportation Engineering from Beihang University in January 2022.</p>
+        <p class="biography" data-i18n="aboutBody">I am an Algorithm Engineer at Xiaomi EV, working on 3D scene representations, world models, and action learning for autonomous driving and robot manipulation.</p>
+        <p class="biography" data-i18n="aboutResearch">I am the first author of GeoVLDrive and a co-author of DriveUniTok and Xiaomi OneVL. My work explores how geometric understanding and future prediction can support reasoning and action generation.</p>
+        <p class="biography" data-i18n="aboutBackground">My earlier work spans geometric world modeling, autoregressive driving, BEV pretraining, and production visual perception. I received my M.Eng. from Beihang University in 2022.</p>
         <p class="personal-note" data-i18n="personalNote">Outside of work, I enjoy hiking, cycling, swimming, and motorsports.</p>
       </section>
       <section id="research" class="academic-section research-section" aria-labelledby="research-title">
         <h2 id="research-title" data-i18n="focusTitle">Research interests</h2>
         <dl class="research-areas">
-          <div><dt data-i18n="researchArea3Title">Vision-language-action learning</dt><dd data-i18n="researchArea3Body">Multimodal representations and reasoning for language-conditioned action generation in autonomous driving and robotic manipulation.</dd></div>
-          <div><dt data-i18n="researchArea2Title">World models</dt><dd data-i18n="researchArea2Body">Action-conditioned future prediction and world-action models that connect scene dynamics with policy learning and planning.</dd></div>
-          <div><dt data-i18n="researchArea1Title">Geometric scene representation</dt><dd data-i18n="researchArea1Body">BEV and 3D scene representations for spatially grounded perception, prediction, and action.</dd></div>
-          <div><dt data-i18n="researchArea4Title">AI agents and agent harnesses</dt><dd data-i18n="researchArea4Body">Context management, tool use, and agent orchestration for reliable long-horizon task execution and evaluation.</dd></div>
+          <div><dt data-i18n="researchArea1Title">VLA, 3D representations, and world models</dt><dd data-i18n="researchArea1Body">Integrating vision-language-action policies with 3D representations and world models for robot manipulation and navigation: grounding action generation in scene geometry and using future-state prediction to refine actions.</dd></div>
+          <div><dt data-i18n="researchArea2Title">From high-level reasoning to action and skills</dt><dd data-i18n="researchArea2Body">Using pretrained foundation models to guide action policies and skill learning, connecting high-level reasoning with precise manipulation and the temporal coordination of long-horizon tasks.</dd></div>
         </dl>
+        <p class="personal-note" data-i18n="additionalInterests">Additional interests: AI agents and agent harnesses, including context management, tool use, and orchestration for reliable task execution.</p>
       </section>
       <section id="publications" class="academic-section publications-section" aria-labelledby="publications-title">
         <div class="section-title-row"><h2 id="publications-title" data-i18n="publicationsTitle">Selected publications</h2><a class="section-source" href="https://scholar.google.com/citations?user=WqSa6isAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar<svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></a></div>
-        <p class="section-note" data-i18n="preprintNotice">Both works are available as arXiv preprints.</p>
+        <p class="section-note" data-i18n="preprintNotice">Available as arXiv preprints. My name is highlighted in each author list.</p>
         <div id="publications-list" class="publications-list">
+          <article class="publication">
+            <figure class="publication-figure">
+              <a class="publication-image-link" href="assets/publications/geovldrive.png" target="_blank" rel="noopener noreferrer" aria-label="View the full figure for GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving"><img src="assets/publications/geovldrive.png" width="2029" height="1293" alt="GeoVLDrive architecture: StreamVGGT geometry features augment Qwen3-VL through gated cross-attention; future geometry, agent motion, and meta-action latent tokens guide trajectory generation and scoring." loading="lazy" decoding="async"></a>
+              <figcaption>
+                <p class="publication-figure-caption">GeoVLDrive architecture (Figure 2)</p>
+                <p class="publication-figure-attribution">Huang et al., 2026</p>
+                <div class="publication-figure-links"><a href="assets/publications/geovldrive.png" target="_blank" rel="noopener noreferrer">Full-size figure</a><a href="https://arxiv.org/html/2611.32510v1#S1.F2" target="_blank" rel="noopener noreferrer">Source</a></div>
+              </figcaption>
+            </figure>
+            <div class="publication-details">
+              <h3><a href="https://arxiv.org/abs/2611.32510" target="_blank" rel="noopener noreferrer">GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving</a></h3>
+              <p class="publication-authors"><strong>JiaHui Huang</strong>, <span>Songyan Zhang</span>, <span>Hanbing Li</span>, <span>Hanchao Leng</span>, <span>Kuiyuan Yang</span>, <span>Guang Chen</span>, <span>Hangjun Ye</span>, <span>Chen Lv</span></p>
+              <p class="publication-venue">arXiv preprint, 2026</p>
+              <p class="publication-question">How can 3D geometry and future scene dynamics ground latent reasoning in a vision-language-action driving policy?</p>
+              <p class="publication-summary">GeoVLDrive injects multi-layer 3D features into a VLM through gated cross-attention. A structured latent chain of thought connects future geometry, key-agent motion, and driving meta-actions to an action expert that generates and ranks trajectories. It achieves 91.8 PDMS on NAVSIM v1 and 90.9 EPDMS on NAVSIM v2.</p>
+              <p class="publication-contribution">First author; led framework design and implementation, data preparation, model training, and evaluation.</p>
+              <div class="publication-links"><a href="https://arxiv.org/abs/2611.32510" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2611.32510" target="_blank" rel="noopener noreferrer">PDF</a><a href="assets/citations/geovldrive.bib" download>BibTeX</a></div>
+            </div>
+          </article>
           <article class="publication">
             <figure class="publication-figure">
               <a class="publication-image-link" href="assets/publications/driveunitok.png" target="_blank" rel="noopener noreferrer" aria-label="View the full figure for DriveUniTok: A Unified Multimodal Tokenizer for Driving World-Action Models"><img src="assets/publications/driveunitok.png" width="2019" height="1388" alt="DriveUniTok encoder and decoder: shared queries combine RGB, projected LiDAR depth, and ego pose into a unified multimodal latent representation." loading="lazy" decoding="async"></a>
@@ -115,20 +136,42 @@
           </article>
         </div>
       </section>
+      <section id="projects" class="academic-section projects-section" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-i18n="projectsTitle">Research projects</h2>
+        <p class="section-note" data-i18n="projectsIntro">Selected team projects at Xiaomi EV, with my responsibilities outlined below.</p>
+        <article class="research-project">
+          <div class="project-heading"><h3 data-i18n="robotTitle">3D-aware VLA for robot manipulation</h3><p class="period" data-i18n="robotPeriod">Sep 2026 — Present</p></div>
+          <p class="project-status" data-i18n="robotStatus">Ongoing research</p>
+          <p class="project-description" data-i18n="robotBody">Exploring how 3D geometry and future-state prediction can improve VLA policies for robot manipulation. Multi-view observations are fused into a shared 3D scene representation, which conditions a VLA policy to generate an initial trajectory. A world model then predicts future states to support trajectory refinement.</p>
+          <p class="project-role" data-i18n="robotRole">Responsible for framework implementation, model training, and evaluation within a team project.</p>
+          <p class="project-progress" data-i18n="robotProgress">Preliminary experiments show benefits from both geometric features and world-model-based trajectory refinement.</p>
+        </article>
+        <article class="research-project">
+          <div class="project-heading"><h3 data-i18n="vamTitle">VAM: Geometric world modeling for driving actions</h3><p class="period" data-i18n="vamPeriod">Jan — Jun 2026</p></div>
+
+          <p class="project-description" data-i18n="vamBody">Developed a system that predicts future scene geometry and generates driving actions autoregressively, with feasibility validated through on-vehicle testing.</p>
+          <p class="project-role" data-i18n="vamRole">One of two core developers. Co-designed the future-geometry backbone and owned the autoregressive action module, including navigation and map conditioning, data preparation, training, simulation evaluation, and iterative improvement through on-vehicle testing.</p>
+        </article>
+        <article class="research-project">
+          <div class="project-heading"><h3 data-i18n="bevTitle">BEV pretraining for perception and action learning</h3><p class="period" data-i18n="bevPeriod">Jan 2025 — Jan 2026</p></div>
+
+          <p class="project-description" data-i18n="bevBody">Studied transferable BEV representations learned from unlabeled driving data, connecting geometric, semantic, and temporal information to downstream perception and action learning.</p>
+          <p class="project-role" data-i18n="bevRole">Responsible for semantic distillation from visual foundation models, future-BEV modeling, training, and downstream evaluation within a team project.</p>
+        </article>
+      </section>
       <section id="experience" class="academic-section experience-section" aria-labelledby="experience-title">
-        <h2 id="experience-title" data-i18n="experienceTitle">Experience</h2>
-        <div class="institution-heading"><div><h3 data-i18n="employerName">Xiaomi EV</h3><p data-i18n="employerRole">Algorithm Engineer</p></div><p class="period" data-i18n="employerPeriod">Feb 2022 – Present</p></div>
-        <p class="institution-description" data-i18n="employerSummary">Algorithm development, model training, and evaluation for autonomous driving perception, BEV representations, world models, and vision-to-action learning.</p>
+        <h2 id="experience-title" data-i18n="experienceTitle">Earlier experience</h2>
+        <div class="institution-heading"><div><h3 data-i18n="employerName">Xiaomi EV</h3><p data-i18n="employerRole">Algorithm Engineer</p></div><p class="period" data-i18n="employerPeriod">Feb 2022 — Present</p></div>
+        <p class="institution-description" data-i18n="employerSummary">Before my recent work on world models and action learning, I worked on production visual perception for autonomous driving.</p>
         <ol class="experience-history">
-          <li><span class="history-period">2026</span><div><h4 data-i18n="stage2026Title">World models and vision-to-action learning</h4><p data-i18n="stage2026Body">Contributing to geometric world models for driving actions and researching VLA methods that combine geometry, world modeling, and reasoning for driving and robotic manipulation.</p></div></li>
-          <li><span class="history-period">2025–2026</span><div><h4 data-i18n="stage2025Title">BEV pretraining and representation learning</h4><p data-i18n="stage2025Body">Responsible for visual foundation model selection, semantic distillation into BEV representations, future BEV prediction, and representation evaluation.</p></div></li>
           <li><span class="history-period">2024–2025</span><div><h4 data-i18n="stage2024Title">Integrated driving and parking perception</h4><p data-i18n="stage2024Body">Worked on multi-camera fusion, multi-task perception training, and detection, and studied the adaptation of vision-language model features to BEV representations.</p></div></li>
           <li><span class="history-period">2022–2023</span><div><h4 data-i18n="stage2022Title">Front-view monocular perception</h4><p data-i18n="stage2022Body">Worked on monocular 3D object detection and geometric depth estimation, including data preparation, model training, validation, and on-vehicle deployment.</p></div></li>
         </ol>
       </section>
       <section id="education" class="academic-section education-section" aria-labelledby="education-title">
         <h2 id="education-title" data-i18n="educationTitle">Education</h2>
-        <div class="institution-heading"><div><h3 data-i18n="schoolName">Beihang University</h3><p data-i18n="degreeName">M.Eng. in Traffic and Transportation Engineering</p></div><p class="period" data-i18n="schoolPeriod">Sep 2019 – Jan 2022</p></div>
+        <div class="institution-heading"><div><h3 data-i18n="schoolName">Beihang University</h3><p data-i18n="degreeName">M.Eng. in Traffic and Transportation Engineering</p></div><p class="period" data-i18n="schoolPeriod">Sep 2019 — Jan 2022</p></div>
+        <div class="institution-heading"><div><h3 data-i18n="bachelorSchool">Beijing Institute of Graphic Communication</h3><p data-i18n="bachelorDegree">Bachelor’s degree in Automation</p></div><p class="period" data-i18n="bachelorPeriod">Sep 2015 — Jun 2019</p></div>
       </section>
       <footer class="site-footer"><p>© <span id="copyright-year">2026</span> Jiahui Huang</p><a class="back-top" href="#top"><span data-i18n="backToTop">Back to top</span><svg class="icon" aria-hidden="true"><use href="#icon-up"/></svg></a></footer>
     </main>

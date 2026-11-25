@@ -2,13 +2,13 @@
 
 Personal website, published with GitHub Pages at https://sally1913105.github.io/.
 
-An academic profile with a concise biography, research interests, selected publications, professional experience, and postgraduate education. English is the default for new visitors; the language controls also provide Chinese and remember the reader's choice.
+An academic profile with a concise biography, research interests, selected publications, research projects, professional experience, and education. English is the default for new visitors; the language controls also provide Chinese and remember the reader's choice.
 
-The profile includes the owner's supplied portrait. Personal image metadata has been removed; the photograph's pixels are unchanged.
+The profile includes the owner's supplied portrait. The photograph's pixels are unchanged.
 
 ## Edit the site
 
-- `index.html`: page structure and default Chinese text.
+- `index.html`: page structure and default English text, including a static publication fallback.
 - `content.js`: Chinese and English copy. Edit the matching values in both languages.
 - `publications.js`: verified publication metadata, research questions, method summaries, original figures, paper/PDF links, and citation file paths.
 - `assets/publications/`: original paper figures and source/attribution records. Clicking a figure opens its full-size version.

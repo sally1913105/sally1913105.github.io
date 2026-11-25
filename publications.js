@@ -2,6 +2,49 @@
 // The two Scholar entries for arXiv:2604.18486 are one publication.
 window.SITE_PUBLICATIONS = [
   {
+    title: "GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving",
+    authors: [
+      "JiaHui Huang",
+      "Songyan Zhang",
+      "Hanbing Li",
+      "Hanchao Leng",
+      "Kuiyuan Yang",
+      "Guang Chen",
+      "Hangjun Ye",
+      "Chen Lv"
+    ],
+    year: 2026,
+    venue: "arXiv preprint",
+    url: "https://arxiv.org/abs/2611.32510",
+    arxiv: "2611.32510",
+    pdf: "https://arxiv.org/pdf/2611.32510",
+    citationFile: "assets/citations/geovldrive.bib",
+    figure: {
+      src: "assets/publications/geovldrive.png",
+      width: 2029,
+      height: 1293,
+      source: "https://arxiv.org/html/2611.32510v1#S1.F2",
+      attribution: "Huang et al., 2026",
+      caption: { en: "GeoVLDrive architecture (Figure 2)", zh: "GeoVLDrive 模型架构（图 2）" },
+      alt: {
+        en: "GeoVLDrive architecture: StreamVGGT geometry features augment Qwen3-VL through gated cross-attention; future geometry, agent motion, and meta-action latent tokens guide trajectory generation and scoring.",
+        zh: "GeoVLDrive 模型架构：通过门控交叉注意力将 StreamVGGT 几何特征注入 Qwen3-VL，以未来几何、智能体运动与元动作潜变量引导轨迹生成和评分。"
+      }
+    },
+    researchQuestion: {
+      en: "How can 3D geometry and future scene dynamics ground latent reasoning in a vision-language-action driving policy?",
+      zh: "如何将三维几何与未来场景动态引入驾驶 VLA 的潜在推理过程？"
+    },
+    summary: {
+      en: "GeoVLDrive injects multi-layer 3D features into a VLM through gated cross-attention. A structured latent chain of thought connects future geometry, key-agent motion, and driving meta-actions to an action expert that generates and ranks trajectories. It achieves 91.8 PDMS on NAVSIM v1 and 90.9 EPDMS on NAVSIM v2.",
+      zh: "GeoVLDrive 通过门控交叉注意力将多层三维特征注入 VLM，并以结构化潜在思维链组织未来几何、关键智能体运动与驾驶元动作，引导动作专家生成候选轨迹并评分。在 NAVSIM v1 上达到 91.8 PDMS，在 NAVSIM v2 上达到 90.9 EPDMS。"
+    },
+    contribution: {
+      en: "First author; led framework design and implementation, data preparation, model training, and evaluation.",
+      zh: "第一作者；主导框架设计与搭建、数据处理、模型训练和评测。"
+    }
+  },
+  {
     title: "DriveUniTok: A Unified Multimodal Tokenizer for Driving World-Action Models",
     authors: [
       "Jingbo Xu",

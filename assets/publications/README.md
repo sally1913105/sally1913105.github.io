@@ -2,6 +2,14 @@
 
 These are unmodified original figures associated with the publications co-authored by the website owner. No figure has been generated, redrawn, or cropped.
 
+## GeoVLDrive
+
+- Figure: GeoVLDrive architecture, Figure 2.
+- Authors: JiaHui Huang, Songyan Zhang, Hanbing Li, et al. (2026).
+- Source: https://arxiv.org/html/2611.32510v1#S1.F2
+- Original asset: https://arxiv.org/html/2611.32510v1/fig2-0926.png
+- This asset was downloaded unchanged from the public arXiv paper.
+
 ## DriveUniTok
 
 - Figure: encoder and decoder architecture, Figure 2.
