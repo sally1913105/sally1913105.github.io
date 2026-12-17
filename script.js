@@ -90,11 +90,26 @@
       const venue = document.createElement('p');
       venue.className = 'publication-venue';
       if (paper.accepted) {
-        const conference = `${paper.venue} ${paper.year}`;
-        const accepted = language === 'zh' ? `${conference} 已录用` : `Accepted at ${conference}`;
-        const presentation = paper.presentation?.[language];
         venue.className += ' publication-venue--accepted';
-        venue.textContent = presentation ? `🎉 ${accepted} · ${presentation}` : `🎉 ${accepted}`;
+        const conference = document.createElement('span');
+        conference.className = 'publication-conference';
+        const icon = document.createElement('span');
+        icon.className = 'publication-conference-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.textContent = '🎉';
+        conference.append(icon, ` ${paper.venue} ${paper.year}`);
+
+        const status = document.createElement('span');
+        status.className = 'publication-conference-status';
+        status.textContent = language === 'zh' ? '已录用' : 'Accepted';
+        const presentation = paper.presentation?.[language];
+        if (presentation) {
+          const type = document.createElement('span');
+          type.className = 'publication-conference-presentation';
+          type.textContent = presentation;
+          status.append(' ', type);
+        }
+        venue.append(conference, ' ', status);
       } else {
         venue.textContent = `${paper.venue}, ${paper.year}`;
       }
