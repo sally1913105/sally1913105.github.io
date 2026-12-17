@@ -1,4 +1,4 @@
-// Metadata verified against the linked official arXiv abstract pages.
+// Paper links and author lists are based on the linked arXiv abstract pages.
 // The two Scholar entries for arXiv:2604.18486 are one publication.
 window.SITE_PUBLICATIONS = [
   {
@@ -54,8 +54,9 @@ window.SITE_PUBLICATIONS = [
       "Hangjun Ye",
       "Yong Li"
     ],
-    year: 2026,
-    venue: "arXiv preprint",
+    year: 2027,
+    venue: "ICLR",
+    accepted: true,
     url: "https://arxiv.org/abs/2610.35044",
     arxiv: "2610.35044",
     pdf: "https://arxiv.org/pdf/2610.35044",

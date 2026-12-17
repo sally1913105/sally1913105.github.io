@@ -89,7 +89,7 @@
       } else appendAuthorNames(authors, paper.authors);
       const venue = document.createElement('p');
       venue.className = 'publication-venue';
-      venue.textContent = `${paper.venue}, ${paper.year}`;
+      venue.textContent = paper.accepted ? `🎉 ${paper.venue} ${paper.year}` : `${paper.venue}, ${paper.year}`;
       details.append(heading, authors, venue);
       if (paper.researchQuestion?.[language]) {
         const question = document.createElement('p');
