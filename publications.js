@@ -137,7 +137,10 @@ window.SITE_PUBLICATIONS = [
       "Long Chen"
     ],
     year: 2026,
-    venue: "arXiv preprint",
+    venue: "NeurIPS",
+    accepted: true,
+    presentation: { en: "Poster", zh: "海报展示" },
+    openReview: "https://openreview.net/forum?id=io21Uc8UVk",
     url: "https://arxiv.org/abs/2604.18486",
     arxiv: "2604.18486",
     pdf: "https://arxiv.org/pdf/2604.18486",

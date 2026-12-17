@@ -79,6 +79,7 @@ h1{font-size:30px;line-height:1.35;letter-spacing:-.035em;white-space:nowrap}
 .authors-expand{display:inline-block;padding:0 0 0 8px;color:var(--link);font-size:12px;text-decoration:underline;text-underline-offset:3px}
 .publication-authors[open]>p{margin-top:9px;padding:12px 15px;background:var(--subtle);border-radius:5px}
 .publication-venue{margin-top:7px;color:var(--muted);font-size:12px;font-style:italic}
+.publication-venue--accepted{width:fit-content;max-width:100%;margin-top:10px;padding:5px 10px;border:1px solid #c8dcf3;border-radius:6px;background:#edf5ff;color:var(--link-hover);font-size:14px;font-style:normal;font-weight:700;line-height:1.5}
 .publication-summary{margin-top:12px;font-size:13px;line-height:1.9}
 .research-project{padding:23px 0;border-bottom:1px solid var(--line)}
 .research-project:last-child{border-bottom:0;padding-bottom:0}

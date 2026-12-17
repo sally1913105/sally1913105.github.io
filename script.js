@@ -89,7 +89,15 @@
       } else appendAuthorNames(authors, paper.authors);
       const venue = document.createElement('p');
       venue.className = 'publication-venue';
-      venue.textContent = paper.accepted ? `🎉 ${paper.venue} ${paper.year}` : `${paper.venue}, ${paper.year}`;
+      if (paper.accepted) {
+        const conference = `${paper.venue} ${paper.year}`;
+        const accepted = language === 'zh' ? `${conference} 已录用` : `Accepted at ${conference}`;
+        const presentation = paper.presentation?.[language];
+        venue.className += ' publication-venue--accepted';
+        venue.textContent = presentation ? `🎉 ${accepted} · ${presentation}` : `🎉 ${accepted}`;
+      } else {
+        venue.textContent = `${paper.venue}, ${paper.year}`;
+      }
       details.append(heading, authors, venue);
       if (paper.researchQuestion?.[language]) {
         const question = document.createElement('p');
@@ -106,6 +114,7 @@
       const links = document.createElement('div');
       links.className = 'publication-links';
       links.append(publicationLink(language === 'zh' ? '论文' : 'Paper', paper.url));
+      if (paper.openReview) links.append(publicationLink('OpenReview', paper.openReview));
       if (paper.pdf) links.append(publicationLink('PDF', paper.pdf));
       if (paper.citationFile) links.append(publicationLink('BibTeX', paper.citationFile, true));
       details.append(links);
